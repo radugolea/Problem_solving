@@ -5,6 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="73154759-e0a9-4d50-850e-dca6a572b95e" name="Changes" comment="sets">
+      <change afterPath="$PROJECT_DIR$/week_7/dictionary_examples.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/week_7/dictionary_tasks.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/week_7/examples.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/week_7/set_task.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/week_7/set_examples.py" beforeDir="false" afterPath="$PROJECT_DIR$/week_7/set_examples.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -43,61 +47,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000295964626" />
-      <entry key="MS500" value="1.0312067083335452" />
-      <entry key="S2" value="1.4250109274276017" />
-      <entry key="S5" value="1.9940652500275116" />
-      <entry key="S10" value="3.02229410097508" />
-      <entry key="S30" value="5.034988933517384" />
-      <entry key="S60" value="6.2231079729235255" />
-      <entry key="M2" value="9.076812144486066" />
-      <entry key="M5" value="20.618618493815095" />
-      <entry key="M10" value="37.18561290747806" />
-      <entry key="M15" value="50.576094461042764" />
-      <entry key="M30" value="86.47807926703759" />
-      <entry key="H1" value="192.60436726206268" />
-      <entry key="H2" value="450.5931793806944" />
-      <entry key="H4" value="813.2100783338235" />
-      <entry key="D1" value="1459.0516157871314" />
-      <entry key="W1" value="1626.8131645820624" />
+      <entry key="MS100" value="1.0002262177885475" />
+      <entry key="MS500" value="1.1871420925030982" />
+      <entry key="S2" value="1.8100206344276986" />
+      <entry key="S5" value="2.317196209875095" />
+      <entry key="S10" value="2.6257568975015064" />
+      <entry key="S30" value="4.152166830319118" />
+      <entry key="S60" value="7.946079210569276" />
+      <entry key="M2" value="15.396220902899072" />
+      <entry key="M5" value="31.30110855348185" />
+      <entry key="M10" value="50.859417550162604" />
+      <entry key="M15" value="67.93201412905447" />
+      <entry key="M30" value="111.85208678555715" />
+      <entry key="H1" value="213.09645580095014" />
+      <entry key="H2" value="459.9011918343026" />
+      <entry key="H4" value="830.0192270355408" />
+      <entry key="D1" value="1529.5252074895975" />
+      <entry key="W1" value="1717.0502011372923" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="5.023498217387704E-46" />
-      <entry key="MS500" value="8.713672848710786E-10" />
-      <entry key="S2" value="0.00543313270199214" />
-      <entry key="S5" value="0.12417098466457566" />
-      <entry key="S10" value="0.352379035650093" />
-      <entry key="S30" value="0.7071544168043751" />
-      <entry key="S60" value="0.882781029331188" />
-      <entry key="M2" value="1.253313526379998" />
-      <entry key="M5" value="2.4187825481108867" />
-      <entry key="M10" value="3.7085999795760336" />
-      <entry key="M15" value="4.58297653866217" />
-      <entry key="M30" value="6.680026486784967" />
-      <entry key="H1" value="11.671006889270167" />
-      <entry key="H2" value="21.804726363770573" />
-      <entry key="H4" value="34.63664249453324" />
-      <entry key="D1" value="55.78400674732374" />
-      <entry key="W1" value="61.05830491575322" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="6.881441929678397E-157" />
+      <entry key="S5" value="3.42824443532454E-63" />
+      <entry key="S10" value="5.855121207391472E-32" />
+      <entry key="S30" value="3.8831005083253546E-11" />
+      <entry key="S60" value="6.2319495861265845E-6" />
+      <entry key="M2" value="0.0025298779180354817" />
+      <entry key="M5" value="0.12928909974903302" />
+      <entry key="M10" value="0.7946712824970633" />
+      <entry key="M15" value="1.6865136209483098" />
+      <entry key="M30" value="4.278064142946488" />
+      <entry key="H1" value="9.494300430915207" />
+      <entry key="H2" value="19.768133304537454" />
+      <entry key="H4" value="33.35976806847445" />
+      <entry key="D1" value="56.88367459281835" />
+      <entry key="W1" value="62.91688770298853" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="5.103788584849115E-6" />
-      <entry key="MS500" value="0.08770748416216646" />
-      <entry key="S2" value="0.6818341421126075" />
-      <entry key="S5" value="1.5913345877973808" />
-      <entry key="S10" value="2.9981540210488222" />
-      <entry key="S30" value="5.560032757374287" />
-      <entry key="S60" value="6.995643690482771" />
-      <entry key="M2" value="10.244247797732038" />
-      <entry key="M5" value="22.954557469422248" />
-      <entry key="M10" value="40.81863537987706" />
-      <entry key="M15" value="55.09054615167488" />
-      <entry key="M30" value="93.10109398068921" />
-      <entry key="H1" value="204.2209735667603" />
-      <entry key="H2" value="472.3431482906656" />
-      <entry key="H4" value="847.800819703871" />
-      <entry key="D1" value="1514.8226050867838" />
-      <entry key="W1" value="1687.8694128299092" />
+      <entry key="MS100" value="0.6200051814758334" />
+      <entry key="MS500" value="1.0814558442548556" />
+      <entry key="S2" value="1.7698045109487368" />
+      <entry key="S5" value="2.296536873614011" />
+      <entry key="S10" value="2.613181093902137" />
+      <entry key="S30" value="4.126624610930254" />
+      <entry key="S60" value="7.903263055620336" />
+      <entry key="M2" value="15.346746975610685" />
+      <entry key="M5" value="31.381734831898562" />
+      <entry key="M10" value="51.60897123161102" />
+      <entry key="M15" value="69.57323027082337" />
+      <entry key="M30" value="116.08440132923893" />
+      <entry key="H1" value="222.54267301886946" />
+      <entry key="H2" value="479.6182083425495" />
+      <entry key="H4" value="863.3342284489578" />
+      <entry key="D1" value="1586.3955486610453" />
+      <entry key="W1" value="1779.9649620467399" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -132,7 +136,10 @@
     "Python.custom_functions.executor": "Run",
     "Python.def calculate.executor": "Run",
     "Python.def identify.executor": "Run",
+    "Python.dictionary_examples.executor": "Run",
+    "Python.dictionary_tasks.executor": "Run",
     "Python.directions.executor": "Run",
+    "Python.examples.executor": "Run",
     "Python.file.executor": "Run",
     "Python.largest_number.executor": "Run",
     "Python.list_new.executor": "Run",
@@ -144,6 +151,7 @@
     "Python.reverse_ascii_find.executor": "Run",
     "Python.set.executor": "Run",
     "Python.set_examples.executor": "Run",
+    "Python.set_task.executor": "Run",
     "Python.student details.executor": "Run",
     "Python.tuple_task.executor": "Run",
     "RunOnceActivity.MCP Project settings loaded": "true",
@@ -199,7 +207,7 @@
       <workItem from="1794314079349" duration="3189000" />
       <workItem from="1794441278281" duration="171000" />
       <workItem from="1795520609092" duration="6456000" />
-      <workItem from="1796049700753" duration="3741000" />
+      <workItem from="1796049700753" duration="5979000" />
     </task>
     <task id="LOCAL-00001" summary="week 4">
       <option name="closed" value="true" />
@@ -361,7 +369,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796052955969</updated>
     </task>
-    <option name="localTasksCounter" value="21" />
+    <task id="LOCAL-00021" summary="sets">
+      <option name="closed" value="true" />
+      <created>1796053449873</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1796053449873</updated>
+    </task>
+    <option name="localTasksCounter" value="22" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -380,12 +396,14 @@
     <MESSAGE value="Added code to demonstrate using def" />
     <MESSAGE value="This is a algorithm to create, read and search a word in a txt file" />
     <MESSAGE value="file copy and modify" />
-    <option name="LAST_COMMIT_MESSAGE" value="file copy and modify" />
+    <MESSAGE value="sets" />
+    <option name="LAST_COMMIT_MESSAGE" value="sets" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Problem_solving$Tuple.coverage" NAME="Tuple Coverage Results" MODIFIED="1794238402653" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_5" />
     <SUITE FILE_PATH="coverage/Problem_solving$custom_functions.coverage" NAME="custom_functions Coverage Results" MODIFIED="1793707251559" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_4" />
     <SUITE FILE_PATH="coverage/Problem_solving$avarage_marks.coverage" NAME="avarage_marks Coverage Results" MODIFIED="1794315744487" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_5" />
+    <SUITE FILE_PATH="coverage/Problem_solving$dictionary_tasks.coverage" NAME="dictionary_tasks Coverage Results" MODIFIED="1796054564196" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_7" />
     <SUITE FILE_PATH="coverage/Problem_solving$student_details.coverage" NAME="student details Coverage Results" MODIFIED="1795530547498" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_6" />
     <SUITE FILE_PATH="coverage/Problem_solving$average_marks.coverage" NAME="average_marks Coverage Results" MODIFIED="1794316451615" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_5" />
     <SUITE FILE_PATH="coverage/Problem_solving$calculate_even.coverage" NAME="calculate_even Coverage Results" MODIFIED="1794315518849" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_5" />
@@ -397,13 +415,16 @@
     <SUITE FILE_PATH="coverage/Problem_solving$lists.coverage" NAME="lists Coverage Results" MODIFIED="1794236653895" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_5" />
     <SUITE FILE_PATH="coverage/Problem_solving$def_identify.coverage" NAME="def identify Coverage Results" MODIFIED="1793707908582" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_4" />
     <SUITE FILE_PATH="coverage/Problem_solving$reverse_ascii_find.coverage" NAME="reverse_ascii_find Coverage Results" MODIFIED="1793696200271" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_4" />
+    <SUITE FILE_PATH="coverage/Problem_solving$dictionary_examples.coverage" NAME="dictionary_examples Coverage Results" MODIFIED="1796053769103" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_7" />
     <SUITE FILE_PATH="coverage/Problem_solving$matrix.coverage" NAME="matrix Coverage Results" MODIFIED="1794441323314" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Problem_solving$Algorithm.coverage" NAME="Algorithm Coverage Results" MODIFIED="1795522833219" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_6" />
     <SUITE FILE_PATH="coverage/Problem_solving$built_in_function.coverage" NAME="built_in_function Coverage Results" MODIFIED="1793692952980" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_4" />
     <SUITE FILE_PATH="coverage/Problem_solving$list_tasks.coverage" NAME="list_tasks Coverage Results" MODIFIED="1794238851959" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_5" />
+    <SUITE FILE_PATH="coverage/Problem_solving$examples.coverage" NAME="examples Coverage Results" MODIFIED="1796055037760" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_7" />
+    <SUITE FILE_PATH="coverage/Problem_solving$set_task.coverage" NAME="set_task Coverage Results" MODIFIED="1796055392998" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_7" />
     <SUITE FILE_PATH="coverage/Problem_solving$largest_number.coverage" NAME="largest_number Coverage Results" MODIFIED="1794441318577" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Problem_solving$path.coverage" NAME="path Coverage Results" MODIFIED="1794240040135" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_5" />
-    <SUITE FILE_PATH="coverage/Problem_solving$set_examples.coverage" NAME="set_examples Coverage Results" MODIFIED="1796053411556" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_7" />
+    <SUITE FILE_PATH="coverage/Problem_solving$set_examples.coverage" NAME="set_examples Coverage Results" MODIFIED="1796053524721" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_7" />
     <SUITE FILE_PATH="coverage/Problem_solving$def_calculate.coverage" NAME="def calculate Coverage Results" MODIFIED="1796050536076" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_4" />
     <SUITE FILE_PATH="coverage/Problem_solving$climb_ladder.coverage" NAME="climb_ladder Coverage Results" MODIFIED="1793710152933" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_4" />
     <SUITE FILE_PATH="coverage/Problem_solving$set.coverage" NAME="set Coverage Results" MODIFIED="1796052803935" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_7" />

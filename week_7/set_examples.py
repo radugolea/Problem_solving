@@ -9,8 +9,6 @@ print(fruit)
 fruit.discard("orange")
 print(fruit)
 
-del fruit
-
 A={1,2,3,4,5,6}
 B={7,8,3,4,5,0}
 C={3,4,5}
@@ -26,5 +24,8 @@ print(C.issubset(A))
 print(C.issubset(B))
 print(D.issubset(A))
 print(D.issubset(B))
-del A,B,C,D
+
+
+print(A | fruit)
+print(A & fruit)
 
