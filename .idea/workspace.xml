@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="73154759-e0a9-4d50-850e-dca6a572b95e" name="Changes" comment="visualisation of a plot chart">
-      <change afterPath="$PROJECT_DIR$/week_8/barChart.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/week_8/graphs.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/week_8/practice.py" afterDir="false" />
+    <list default="true" id="73154759-e0a9-4d50-850e-dca6a572b95e" name="Changes" comment="sets and dictionary">
+      <change afterPath="$PROJECT_DIR$/week_8/csv visualisation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/week_8/square.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -36,8 +35,8 @@
 }</component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/radugolea/Problem_solving&quot;,
-    &quot;accountId&quot;: &quot;dfecd748-feac-42f4-ad61-dac903ad206c&quot;
+    &quot;url&quot;: &quot;https://github.com/radugolea/Problem_solving.git&quot;,
+    &quot;accountId&quot;: &quot;08ece1c2-ca94-4231-9101-9a17ef3cf9e5&quot;
   }
 }</component>
   <component name="McpProjectServerCommands">
@@ -46,61 +45,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.4430653576867265E-46" />
-      <entry key="MS500" value="7.819848679752873E-10" />
-      <entry key="S2" value="0.007533226189512992" />
-      <entry key="S5" value="0.21429480532264672" />
-      <entry key="S10" value="0.8168536913896958" />
-      <entry key="S30" value="4.7107799146997555" />
-      <entry key="S60" value="10.445973816493794" />
-      <entry key="M2" value="18.594056578362725" />
-      <entry key="M5" value="30.358113779160547" />
-      <entry key="M10" value="42.559504264291874" />
-      <entry key="M15" value="56.64870722292466" />
-      <entry key="M30" value="108.63965192813556" />
-      <entry key="H1" value="220.6442769424365" />
-      <entry key="H2" value="460.2422675378323" />
-      <entry key="H4" value="858.6805487468565" />
-      <entry key="D1" value="1740.7620295600398" />
-      <entry key="W1" value="2000.1479884248524" />
+      <entry key="MS100" value="6.391734848745204E-164" />
+      <entry key="MS500" value="2.30725345162187E-33" />
+      <entry key="S2" value="9.250595967071195E-9" />
+      <entry key="S5" value="0.001303130633752116" />
+      <entry key="S10" value="0.09405689450105134" />
+      <entry key="S30" value="2.106394638580758" />
+      <entry key="S60" value="5.0078596279825485" />
+      <entry key="M2" value="8.376637970191396" />
+      <entry key="M5" value="13.587519770500887" />
+      <entry key="M10" value="21.608741239759517" />
+      <entry key="M15" value="32.43115279738085" />
+      <entry key="M30" value="72.45458151455512" />
+      <entry key="H1" value="166.4088073596789" />
+      <entry key="H2" value="396.15369647446886" />
+      <entry key="H4" value="775.0300900805652" />
+      <entry key="D1" value="1566.1265437095246" />
+      <entry key="W1" value="1790.0274820095208" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000000000002" />
-      <entry key="S2" value="1.000112522411706" />
-      <entry key="S5" value="1.0263327134219749" />
-      <entry key="S10" value="1.1622736267821872" />
-      <entry key="S30" value="1.551321749128605" />
-      <entry key="S60" value="1.8469628404515883" />
-      <entry key="M2" value="2.325071601871892" />
-      <entry key="M5" value="3.083606217417078" />
-      <entry key="M10" value="3.799396060928133" />
-      <entry key="M15" value="4.562926059478819" />
-      <entry key="M30" value="7.255220356798031" />
-      <entry key="H1" value="12.938474914146168" />
-      <entry key="H2" value="23.84891373442503" />
-      <entry key="H4" value="39.786783089763496" />
-      <entry key="D1" value="71.5230010732231" />
-      <entry key="W1" value="80.38191637219698" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000000004146" />
+      <entry key="S10" value="1.0000009072671798" />
+      <entry key="S30" value="1.0153640334728347" />
+      <entry key="S60" value="1.17818025748985" />
+      <entry key="M2" value="1.6463262590948087" />
+      <entry key="M5" value="2.549941800804864" />
+      <entry key="M10" value="3.235307613668713" />
+      <entry key="M15" value="3.701252959733844" />
+      <entry key="M30" value="5.2390280331056704" />
+      <entry key="H1" value="9.350865318730113" />
+      <entry key="H2" value="18.859424181430846" />
+      <entry key="H4" value="33.06156753173597" />
+      <entry key="D1" value="60.28885683002483" />
+      <entry key="W1" value="67.66224269089231" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.0336246488800376E-4" />
-      <entry key="MS500" value="0.15954109678747302" />
-      <entry key="S2" value="0.6392113910368461" />
-      <entry key="S5" value="1.0627524825857149" />
-      <entry key="S10" value="1.8554602544241632" />
-      <entry key="S30" value="6.143614085048231" />
-      <entry key="S60" value="12.185825347618541" />
-      <entry key="M2" value="20.824903665957844" />
-      <entry key="M5" value="33.371275504639534" />
-      <entry key="M10" value="46.30157880620571" />
-      <entry key="M15" value="61.156426198300494" />
-      <entry key="M30" value="115.83857513936704" />
-      <entry key="H1" value="233.52598285797356" />
-      <entry key="H2" value="484.03491730550604" />
-      <entry key="H4" value="898.4176182440606" />
-      <entry key="D1" value="1812.2691290922155" />
-      <entry key="W1" value="2080.5273190922735" />
+      <entry key="MS100" value="3.220652160450308E-9" />
+      <entry key="MS500" value="0.020025748815003016" />
+      <entry key="S2" value="0.37618129490504576" />
+      <entry key="S5" value="0.6773208172987837" />
+      <entry key="S10" value="0.9054964637684327" />
+      <entry key="S30" value="2.984513426345262" />
+      <entry key="S60" value="6.066312462422369" />
+      <entry key="M2" value="9.932867150533903" />
+      <entry key="M5" value="16.08490744351849" />
+      <entry key="M10" value="24.806892058580093" />
+      <entry key="M15" value="36.09852952044072" />
+      <entry key="M30" value="77.65923614009056" />
+      <entry key="H1" value="175.72067165420566" />
+      <entry key="H2" value="414.9682554801555" />
+      <entry key="H4" value="808.049316932105" />
+      <entry key="D1" value="1626.4016348228895" />
+      <entry key="W1" value="1857.6874907192232" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -119,67 +118,69 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.Algorithm.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Tuple.executor&quot;: &quot;Run&quot;,
-    &quot;Python.another_list.executor&quot;: &quot;Run&quot;,
-    &quot;Python.avarage_marks.executor&quot;: &quot;Run&quot;,
-    &quot;Python.average_marks.executor&quot;: &quot;Run&quot;,
-    &quot;Python.barChart.executor&quot;: &quot;Run&quot;,
-    &quot;Python.built_in_function.executor&quot;: &quot;Run&quot;,
-    &quot;Python.buit in func.executor&quot;: &quot;Run&quot;,
-    &quot;Python.calculate_even.executor&quot;: &quot;Run&quot;,
-    &quot;Python.climb_ladder.executor&quot;: &quot;Run&quot;,
-    &quot;Python.cross_bridge.executor&quot;: &quot;Run&quot;,
-    &quot;Python.custom_functions.executor&quot;: &quot;Run&quot;,
-    &quot;Python.def calculate.executor&quot;: &quot;Run&quot;,
-    &quot;Python.def identify.executor&quot;: &quot;Run&quot;,
-    &quot;Python.dictionary_examples.executor&quot;: &quot;Run&quot;,
-    &quot;Python.dictionary_tasks.executor&quot;: &quot;Run&quot;,
-    &quot;Python.directions.executor&quot;: &quot;Run&quot;,
-    &quot;Python.examples.executor&quot;: &quot;Run&quot;,
-    &quot;Python.file.executor&quot;: &quot;Run&quot;,
-    &quot;Python.graphs.executor&quot;: &quot;Run&quot;,
-    &quot;Python.largest_number.executor&quot;: &quot;Run&quot;,
-    &quot;Python.linechart.executor&quot;: &quot;Run&quot;,
-    &quot;Python.list_new.executor&quot;: &quot;Run&quot;,
-    &quot;Python.list_tasks.executor&quot;: &quot;Run&quot;,
-    &quot;Python.lists.executor&quot;: &quot;Run&quot;,
-    &quot;Python.matrix.executor&quot;: &quot;Run&quot;,
-    &quot;Python.multiple.executor&quot;: &quot;Run&quot;,
-    &quot;Python.multiple_steps.executor&quot;: &quot;Run&quot;,
-    &quot;Python.path.executor&quot;: &quot;Run&quot;,
-    &quot;Python.practice.executor&quot;: &quot;Run&quot;,
-    &quot;Python.reverse_ascii_find.executor&quot;: &quot;Run&quot;,
-    &quot;Python.set.executor&quot;: &quot;Run&quot;,
-    &quot;Python.set_examples.executor&quot;: &quot;Run&quot;,
-    &quot;Python.set_task.executor&quot;: &quot;Run&quot;,
-    &quot;Python.student details.executor&quot;: &quot;Run&quot;,
-    &quot;Python.tuple_task.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;settings.sync&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Algorithm.executor": "Run",
+    "Python.Tuple.executor": "Run",
+    "Python.another_list.executor": "Run",
+    "Python.avarage_marks.executor": "Run",
+    "Python.average_marks.executor": "Run",
+    "Python.built_in_function.executor": "Run",
+    "Python.buit in func.executor": "Run",
+    "Python.calculate_even.executor": "Run",
+    "Python.climb_ladder.executor": "Run",
+    "Python.cross_bridge.executor": "Run",
+    "Python.csv visualisation.executor": "Run",
+    "Python.custom_functions.executor": "Run",
+    "Python.def calculate.executor": "Run",
+    "Python.def identify.executor": "Run",
+    "Python.dictionary_examples.executor": "Run",
+    "Python.dictionary_tasks.executor": "Run",
+    "Python.directions.executor": "Run",
+    "Python.examples.executor": "Run",
+    "Python.file.executor": "Run",
+    "Python.graphs.executor": "Run",
+    "Python.hourglass.executor": "Run",
+    "Python.largest_number.executor": "Run",
+    "Python.list_new.executor": "Run",
+    "Python.list_tasks.executor": "Run",
+    "Python.lists.executor": "Run",
+    "Python.matrix.executor": "Run",
+    "Python.multiple_steps.executor": "Run",
+    "Python.path.executor": "Run",
+    "Python.reverse_ascii_find.executor": "Run",
+    "Python.set.executor": "Run",
+    "Python.set_examples.executor": "Run",
+    "Python.set_task.executor": "Run",
+    "Python.single numbers.executor": "Run",
+    "Python.square.executor": "Run",
+    "Python.student details.executor": "Run",
+    "Python.tuple_task.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "deletionFromPopupRequiresConfirmation": "false",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "settings.sync",
+    "to.speed.mode.migration.done": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
       <recent name="$PROJECT_DIR$/week_5" />
       <recent name="$PROJECT_DIR$/week_4" />
     </key>
@@ -187,7 +188,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-9e1d95ea72ba-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.329" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-PY-263.7307.351" />
+        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
       </set>
     </attachedChunks>
   </component>
@@ -210,8 +212,9 @@
       <workItem from="1794314079349" duration="3189000" />
       <workItem from="1794441278281" duration="171000" />
       <workItem from="1795520609092" duration="6456000" />
-      <workItem from="1796049700753" duration="5979000" />
-      <workItem from="1796661291560" duration="377000" />
+      <workItem from="1796049700753" duration="6124000" />
+      <workItem from="1796113401033" duration="1953000" />
+      <workItem from="1796635801115" duration="1769000" />
     </task>
     <task id="LOCAL-00001" summary="week 4">
       <option name="closed" value="true" />
@@ -381,23 +384,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796053449873</updated>
     </task>
-    <task id="LOCAL-00022" summary="visualisation of a plot chart">
+    <task id="LOCAL-00022" summary="sets and dictionary">
       <option name="closed" value="true" />
-      <created>1796656195996</created>
+      <created>1796055696367</created>
       <option name="number" value="00022" />
       <option name="presentableId" value="LOCAL-00022" />
       <option name="project" value="LOCAL" />
-      <updated>1796656195997</updated>
+      <updated>1796055696367</updated>
     </task>
-    <task id="LOCAL-00023" summary="visualisation of a plot chart">
-      <option name="closed" value="true" />
-      <created>1796656333864</created>
-      <option name="number" value="00023" />
-      <option name="presentableId" value="LOCAL-00023" />
-      <option name="project" value="LOCAL" />
-      <updated>1796656333864</updated>
-    </task>
-    <option name="localTasksCounter" value="24" />
+    <option name="localTasksCounter" value="23" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -428,13 +423,12 @@
     <MESSAGE value="This is a algorithm to create, read and search a word in a txt file" />
     <MESSAGE value="file copy and modify" />
     <MESSAGE value="sets" />
-    <MESSAGE value="visualisation of a plot chart" />
-    <option name="LAST_COMMIT_MESSAGE" value="visualisation of a plot chart" />
+    <MESSAGE value="sets and dictionary" />
+    <option name="LAST_COMMIT_MESSAGE" value="sets and dictionary" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Problem_solving$custom_functions.coverage" NAME="custom_functions Coverage Results" MODIFIED="1793707251559" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_4" />
     <SUITE FILE_PATH="coverage/Problem_solving$Tuple.coverage" NAME="Tuple Coverage Results" MODIFIED="1794238402653" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_5" />
-    <SUITE FILE_PATH="coverage/Problem_solving$multiple.coverage" NAME="multiple Coverage Results" MODIFIED="1796656993789" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_8" />
     <SUITE FILE_PATH="coverage/Problem_solving$avarage_marks.coverage" NAME="avarage_marks Coverage Results" MODIFIED="1794315744487" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_5" />
     <SUITE FILE_PATH="coverage/Problem_solving$dictionary_tasks.coverage" NAME="dictionary_tasks Coverage Results" MODIFIED="1796054564196" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_7" />
     <SUITE FILE_PATH="coverage/Problem_solving$student_details.coverage" NAME="student details Coverage Results" MODIFIED="1795530547498" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_6" />
@@ -442,30 +436,31 @@
     <SUITE FILE_PATH="coverage/Problem_solving$average_marks.coverage" NAME="average_marks Coverage Results" MODIFIED="1794316451615" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_5" />
     <SUITE FILE_PATH="coverage/Problem_solving$directions.coverage" NAME="directions Coverage Results" MODIFIED="1794240707831" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_5" />
     <SUITE FILE_PATH="coverage/Problem_solving$another_list.coverage" NAME="another_list Coverage Results" MODIFIED="1794238014606" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_5" />
+    <SUITE FILE_PATH="coverage/Problem_solving$csv_visualisation.coverage" NAME="csv visualisation Coverage Results" MODIFIED="1796733843046" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_8" />
     <SUITE FILE_PATH="coverage/Problem_solving$tuple_task.coverage" NAME="tuple_task Coverage Results" MODIFIED="1794241234118" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_5" />
     <SUITE FILE_PATH="coverage/Problem_solving$file.coverage" NAME="file Coverage Results" MODIFIED="1795524150885" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_6" />
     <SUITE FILE_PATH="coverage/Problem_solving$multiple_steps.coverage" NAME="multiple_steps Coverage Results" MODIFIED="1793711791366" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_4" />
     <SUITE FILE_PATH="coverage/Problem_solving$lists.coverage" NAME="lists Coverage Results" MODIFIED="1794236653895" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_5" />
     <SUITE FILE_PATH="coverage/Problem_solving$def_identify.coverage" NAME="def identify Coverage Results" MODIFIED="1793707908582" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_4" />
+    <SUITE FILE_PATH="coverage/Problem_solving$square.coverage" NAME="square Coverage Results" MODIFIED="1796733475192" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_8" />
     <SUITE FILE_PATH="coverage/Problem_solving$reverse_ascii_find.coverage" NAME="reverse_ascii_find Coverage Results" MODIFIED="1793696200271" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_4" />
-    <SUITE FILE_PATH="coverage/Problem_solving$dictionary_examples.coverage" NAME="dictionary_examples Coverage Results" MODIFIED="1796654894153" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_7" />
+    <SUITE FILE_PATH="coverage/Problem_solving$dictionary_examples.coverage" NAME="dictionary_examples Coverage Results" MODIFIED="1796053769103" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_7" />
     <SUITE FILE_PATH="coverage/Problem_solving$matrix.coverage" NAME="matrix Coverage Results" MODIFIED="1794441323314" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Problem_solving$Algorithm.coverage" NAME="Algorithm Coverage Results" MODIFIED="1795522833219" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_6" />
+    <SUITE FILE_PATH="coverage/Problem_solving$single_numbers.coverage" NAME="single numbers Coverage Results" MODIFIED="1796636362832" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_8" />
     <SUITE FILE_PATH="coverage/Problem_solving$built_in_function.coverage" NAME="built_in_function Coverage Results" MODIFIED="1793692952980" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_4" />
-    <SUITE FILE_PATH="coverage/Problem_solving$barChart.coverage" NAME="barChart Coverage Results" MODIFIED="1796660603246" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_8" />
-    <SUITE FILE_PATH="coverage/Problem_solving$graphs.coverage" NAME="graphs Coverage Results" MODIFIED="1796661195838" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_8" />
+    <SUITE FILE_PATH="coverage/Problem_solving$graphs.coverage" NAME="graphs Coverage Results" MODIFIED="1796730546489" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_8" />
     <SUITE FILE_PATH="coverage/Problem_solving$list_tasks.coverage" NAME="list_tasks Coverage Results" MODIFIED="1794238851959" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_5" />
+    <SUITE FILE_PATH="coverage/Problem_solving$examples.coverage" NAME="examples Coverage Results" MODIFIED="1796055037760" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_7" />
     <SUITE FILE_PATH="coverage/Problem_solving$set_task.coverage" NAME="set_task Coverage Results" MODIFIED="1796055392998" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_7" />
-    <SUITE FILE_PATH="coverage/Problem_solving$examples.coverage" NAME="examples Coverage Results" MODIFIED="1796654933120" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_7" />
     <SUITE FILE_PATH="coverage/Problem_solving$largest_number.coverage" NAME="largest_number Coverage Results" MODIFIED="1794441318577" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/Problem_solving$path.coverage" NAME="path Coverage Results" MODIFIED="1794240040135" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_5" />
     <SUITE FILE_PATH="coverage/Problem_solving$set_examples.coverage" NAME="set_examples Coverage Results" MODIFIED="1796053524721" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_7" />
-    <SUITE FILE_PATH="coverage/Problem_solving$def_calculate.coverage" NAME="def calculate Coverage Results" MODIFIED="1796050536076" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_4" />
+    <SUITE FILE_PATH="coverage/Problem_solving$hourglass.coverage" NAME="hourglass Coverage Results" MODIFIED="1796114140621" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_7" />
+    <SUITE FILE_PATH="coverage/Problem_solving$def_calculate.coverage" NAME="def calculate Coverage Results" MODIFIED="1796113538041" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_4" />
     <SUITE FILE_PATH="coverage/Problem_solving$climb_ladder.coverage" NAME="climb_ladder Coverage Results" MODIFIED="1793710152933" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_4" />
     <SUITE FILE_PATH="coverage/Problem_solving$set.coverage" NAME="set Coverage Results" MODIFIED="1796052803935" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_7" />
-    <SUITE FILE_PATH="coverage/Problem_solving$linechart.coverage" NAME="linechart Coverage Results" MODIFIED="1796656863321" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_8" />
     <SUITE FILE_PATH="coverage/Problem_solving$list_new.coverage" NAME="list_new Coverage Results" MODIFIED="1794237108536" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_5" />
-    <SUITE FILE_PATH="coverage/Problem_solving$practice.coverage" NAME="practice Coverage Results" MODIFIED="1796657671123" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_8" />
     <SUITE FILE_PATH="coverage/Problem_solving$buit_in_func.coverage" NAME="buit in func Coverage Results" MODIFIED="1793633206189" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_4" />
     <SUITE FILE_PATH="coverage/Problem_solving$cross_bridge.coverage" NAME="cross_bridge Coverage Results" MODIFIED="1793709251818" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/week_4" />
   </component>
